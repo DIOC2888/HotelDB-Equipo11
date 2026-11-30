@@ -1,0 +1,7 @@
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.xel
+.env
+*.local.sql
